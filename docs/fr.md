@@ -1,21 +1,26 @@
 # DeepInfra
 
-Intégration DeepInfra pour Gladys Assistant.
+Utilisez les modèles ouverts à bas coût de DeepInfra (Llama, Qwen, DeepSeek...) comme fournisseur d'IA de Gladys Assistant.
 
 ## Installation
 
 1. Dans Gladys, ouvrez **Intégrations**, puis le store des intégrations externes.
 2. Cherchez **DeepInfra** et cliquez sur **Installer**.
-3. Attendez que le conteneur démarre : l'intégration apparaît dans la liste.
+3. Attendez le démarrage du conteneur : l'intégration apparaît dans la liste.
 
 ## Configuration
 
-Ouvrez l'onglet **Configuration** de l'intégration et remplissez les champs demandés. Chaque champ est expliqué directement à l'écran. Enregistrez : l'intégration se connecte et affiche son état.
+1. Créez une clé d'API sur [deepinfra.com](https://deepinfra.com) (tableau de bord, **API keys**).
+2. Ouvrez l'onglet **Configuration** de l'intégration et collez-la dans **Clé d'API**.
+3. Au besoin, changez le **modèle de conversation** (il doit gérer les outils), le **modèle rapide** qui détermine l'intention, et la **température**.
+4. Enregistrez, puis sélectionnez DeepInfra comme fournisseur d'IA dans les réglages IA de Gladys.
 
 ## Utilisation
 
-Les appareils trouvés par l'intégration apparaissent dans Gladys. Vous pouvez les ajouter à vos tableaux de bord et les utiliser dans vos scènes.
+Une fois sélectionné, toutes les requêtes d'IA de Gladys (chat, routeur d'intentions, création de scènes, résumé hebdomadaire) passent par DeepInfra. Les appels sont facturés par DeepInfra. Le fournisseur voit vos messages et les états d'appareils utiles à la réponse.
+
+Cette intégration n'a ni appareils, ni déclencheurs, ni actions de scène, ni widgets : c'est uniquement un fournisseur d'IA.
 
 ## Aide
 
-Une question ou un problème ? Posez-la sur le [forum de la communauté Gladys](https://community.gladysassistant.com) ou ouvrez une issue sur le [dépôt GitHub](https://github.com/gboulvin/gladys-deepinfra/issues).
+Une question ou un problème ? Demandez sur le [forum de la communauté Gladys](https://community.gladysassistant.com) ou ouvrez un ticket sur le [dépôt GitHub](https://github.com/gboulvin/gladys-deepinfra/issues).
