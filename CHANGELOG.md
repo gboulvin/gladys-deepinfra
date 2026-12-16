@@ -12,6 +12,16 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the DeepInfra integration, created from the Gladys JavaScript template.
+- DeepInfra AI provider (manifest `type: "ai"`): every Gladys AI request is answered by DeepInfra's OpenAI-compatible API, with a chat model, a fast model for the intent router and a temperature setting.
+- Real descriptions of the integration in English, French, German and Spanish.
+- Cover image drawn for the integration.
+
+### Removed
+
+- The template's demo devices, weather driver, scene triggers/actions and widget (an AI provider has none of them).
+
+### Changed
+
+- The SDK is at its latest version (0.16.1, already the one in use).
 
 [Unreleased]: https://github.com/gboulvin/gladys-deepinfra/commits/main

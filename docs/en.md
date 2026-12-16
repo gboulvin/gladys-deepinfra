@@ -1,6 +1,6 @@
 # DeepInfra
 
-Modèles ouverts à bas coût
+Use DeepInfra's low-cost open models (Llama, Qwen, DeepSeek...) as the AI provider of Gladys Assistant.
 
 ## Installation
 
@@ -10,11 +10,16 @@ Modèles ouverts à bas coût
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+1. Create an API key on [deepinfra.com](https://deepinfra.com) (dashboard, **API keys**).
+2. Open the **Configuration** tab of the integration and paste it in **API key**.
+3. Optionally change the **chat model** (it must support tool calling), the **fast model** used to route intents, and the **temperature**.
+4. Save, then select DeepInfra as the AI provider in the Gladys AI settings.
 
 ## Usage
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+Once selected, every AI request of Gladys (chat, intent router, scene creation, weekly digest) goes to DeepInfra. Calls are billed by DeepInfra. The provider sees your chat messages and the device states needed to answer.
+
+This integration has no devices, scene triggers, scene actions or dashboard widgets: it is an AI provider only.
 
 ## Help
 
