@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-16
+
 ### Added
 
 - DeepInfra AI provider (manifest `type: "ai"`): every Gladys AI request is answered by DeepInfra's OpenAI-compatible API, with a chat model, a fast model for the intent router and a temperature setting.
@@ -24,4 +26,5 @@ the notes of the version's GitHub Release.
 
 - The SDK is at its latest version (0.16.1, already the one in use).
 
-[Unreleased]: https://github.com/gboulvin/gladys-deepinfra/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-deepinfra/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-deepinfra/releases/tag/v1.1.0
